@@ -72,7 +72,7 @@
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-387%20hrs%202%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.20%20million%20lines%20of%20code-blue?style=flat)
 
@@ -92,18 +92,18 @@
 
 ```text
 🌞 Morning                6445 commits        █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
-🌆 Daytime                11470 commits       ██████████░░░░░░░░░░░░░░░   38.06 % 
-🌃 Evening                8835 commits        ███████░░░░░░░░░░░░░░░░░░   29.32 % 
-🌙 Night                  3383 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
+🌆 Daytime                11472 commits       ██████████░░░░░░░░░░░░░░░   38.07 % 
+🌃 Evening                8836 commits        ███████░░░░░░░░░░░░░░░░░░   29.32 % 
+🌙 Night                  3384 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.23 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   4826 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.02 % 
-Tuesday                  6961 commits        ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+Monday                   4826 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.01 % 
+Tuesday                  6962 commits        ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
 Wednesday                4141 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.74 % 
 Thursday                 3160 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.49 % 
-Friday                   5563 commits        █████░░░░░░░░░░░░░░░░░░░░   18.46 % 
+Friday                   5566 commits        █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
 Saturday                 2261 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
 Sunday                   3221 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.69 % 
 ```
@@ -115,43 +115,42 @@ Sunday                   3221 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    36 hrs 41 mins      █████████████████████░░░░   84.20 % 
-Python                   2 hrs 51 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.55 % 
-JavaScript               1 hr 57 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
-Markdown                 1 hr 9 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   02.66 % 
-TeX                      28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
+Other                    30 hrs 19 mins      ███████████████████░░░░░░   77.81 % 
+Python                   3 hrs 59 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+JavaScript               2 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Markdown                 1 hr 18 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.37 % 
+TeX                      28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.22 % 
 
 🔥 Editors: 
-Edge                     34 hrs              ████████████████████░░░░░   78.06 % 
-Opencode Desktop         5 hrs 53 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
-OpenCode                 3 hrs 25 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.87 % 
-Opencode Cli             14 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.57 % 
+Edge                     31 hrs 44 mins      ████████████████████░░░░░   81.44 % 
+OpenCode                 3 hrs 47 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
+Opencode Cli             1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.76 % 
+Opencode Desktop         1 hr 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.07 % 
 
 🐱‍💻 Projects: 
-twin                     10 hrs 1 min        ██████░░░░░░░░░░░░░░░░░░░   23.00 % 
-didact-style-test        5 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.08 % 
-img-auto-parallax        4 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-qwen-image-2.1           4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   09.73 % 
-OS                       4 hrs 1 min         ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+twin                     10 hrs              ██████░░░░░░░░░░░░░░░░░░░   25.70 % 
+didact-style-test        5 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
+img-auto-parallax        4 hrs 51 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.48 % 
+qwen-image-2.1           4 hrs 14 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
+ModelOne                 3 hrs 5 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
 
 💻 Operating System: 
-Mac                      33 hrs 57 mins      ███████████████████░░░░░░   77.92 % 
-Linux                    9 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   21.92 % 
-Windows                  4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+Mac                      28 hrs 7 mins       ██████████████████░░░░░░░   72.18 % 
+Linux                    10 hrs 50 mins      ███████░░░░░░░░░░░░░░░░░░   27.82 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 9 hrs 33 mins (21.94%)
+⏱ AI Coding Time: 7 hrs 14 mins (18.56%)
 
-✍️ 881 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 2,344 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 29,577,653 Input Tokens, 225,655 Output Tokens
+🔤 31,344,910 Input Tokens, 308,167 Output Tokens
 
-💵 $88.41 Estimated AI Cost This Week
+💵 $97.75 Estimated AI Cost This Week
 
-🧠 30 AI Sessions, 120 AI Prompts
+🧠 17 AI Sessions, 85 AI Prompts
 
 Opencode-Desktop         881 lines           █████████████████████████   100.00 % 
 Inkling                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -160,8 +159,8 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 65 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
+📝 Concise Prompter — average 42 characters per prompt
+🔁 Iterative Prompter — average 5 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -178,7 +177,7 @@ Lua                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 06/12/2026 04:41:06 UTC
+ Last Updated on 07/12/2026 05:02:34 UTC
 <!--END_SECTION:waka-->
 
 </details>
