@@ -92,19 +92,19 @@
 
 ```text
 🌞 Morning                6475 commits        █████░░░░░░░░░░░░░░░░░░░░   21.12 % 
-🌆 Daytime                11649 commits       ██████████░░░░░░░░░░░░░░░   38.00 % 
-🌃 Evening                8962 commits        ███████░░░░░░░░░░░░░░░░░░   29.23 % 
+🌆 Daytime                11649 commits       █████████░░░░░░░░░░░░░░░░   37.99 % 
+🌃 Evening                8965 commits        ███████░░░░░░░░░░░░░░░░░░   29.24 % 
 🌙 Night                  3573 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.65 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
 Monday                   4847 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.81 % 
-Tuesday                  7084 commits        ██████░░░░░░░░░░░░░░░░░░░   23.11 % 
-Wednesday                4208 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.73 % 
+Tuesday                  7084 commits        ██████░░░░░░░░░░░░░░░░░░░   23.10 % 
+Wednesday                4208 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.72 % 
 Thursday                 3199 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.43 % 
 Friday                   5665 commits        █████░░░░░░░░░░░░░░░░░░░░   18.48 % 
-Saturday                 2345 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.65 % 
+Saturday                 2348 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
 Sunday                   3311 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.80 % 
 ```
 
@@ -115,54 +115,51 @@ Sunday                   3311 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    33 hrs 20 mins      ████████████████░░░░░░░░░   62.00 % 
-Markdown                 9 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.83 % 
-Python                   6 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
-JavaScript               2 hrs 56 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
-Rust                     41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
+Other                    27 hrs 34 mins      ███████████████░░░░░░░░░░   61.22 % 
+Markdown                 9 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.98 % 
+Python                   5 hrs 41 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.63 % 
+Rust                     41 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.52 % 
+JSON                     28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
 
 🔥 Editors: 
-Edge                     37 hrs 55 mins      ██████████████████░░░░░░░   70.51 % 
-Opencode Cli             9 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.90 % 
-OpenCode                 3 hrs 43 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
-Codebuddy Code           1 hr 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
-Opencode Desktop         45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
+Edge                     33 hrs 9 mins       ██████████████████░░░░░░░   73.61 % 
+Opencode Cli             9 hrs 28 mins       █████░░░░░░░░░░░░░░░░░░░░   21.05 % 
+Codebuddy Code           1 hr 44 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.87 % 
+OpenCode                 39 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
 
 🐱‍💻 Projects: 
-ModelOne                 14 hrs 19 mins      ███████░░░░░░░░░░░░░░░░░░   26.65 % 
-noutious                 6 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
-eidolon                  4 hrs 44 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-qwen-image-2.1           4 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-twin                     3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.88 % 
+ModelOne                 14 hrs 13 mins      ████████░░░░░░░░░░░░░░░░░   31.59 % 
+noutious                 6 hrs 11 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.75 % 
+eidolon                  5 hrs 10 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.48 % 
+twin                     3 hrs 41 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.20 % 
+FlatLaf                  2 hrs 53 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
 
 💻 Operating System: 
-Mac                      34 hrs 29 mins      ████████████████░░░░░░░░░   64.13 % 
-Linux                    19 hrs 17 mins      █████████░░░░░░░░░░░░░░░░   35.87 % 
+Mac                      33 hrs 9 mins       ██████████████████░░░░░░░   73.60 % 
+Linux                    11 hrs 53 mins      ███████░░░░░░░░░░░░░░░░░░   26.40 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 hrs 51 mins (29.49%)
+⏱ AI Coding Time: 11 hrs 53 mins (26.39%)
 
-✍️ 7,347 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 7,205 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 41,911,411 Input Tokens, 907,417 Output Tokens
+🔤 14,455,970 Input Tokens, 731,362 Output Tokens
 
-💵 $283.00 Estimated AI Cost This Week
+💵 $200.46 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 129 AI Prompts
+🧠 14 AI Sessions, 104 AI Prompts
 
-DeepSeek                 553 lines           ████████████████░░░░░░░░░   63.49 % 
-Tencent Hy               176 lines           █████░░░░░░░░░░░░░░░░░░░░   20.21 % 
-Opencode-Desktop         142 lines           ████░░░░░░░░░░░░░░░░░░░░░   16.30 % 
-Inkling                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+DeepSeek                 553 lines           ███████████████████░░░░░░   75.86 % 
+Tencent Hy               176 lines           ██████░░░░░░░░░░░░░░░░░░░   24.14 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 3,439 characters per prompt
-🔁 Iterative Prompter — average 9 prompts per session
+📚 Verbose Prompter — average 4,248 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -179,7 +176,7 @@ Lua                      1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 12/12/2026 12:50:10 UTC
+ Last Updated on 13/12/2026 10:40:13 UTC
 <!--END_SECTION:waka-->
 
 </details>
