@@ -68,44 +68,44 @@
 </summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-934%20hrs%2049%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-938%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-398%20hrs%2055%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-20.69%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-22.93%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 657.8 kB Used in GitHub's Storage 
+> 📦 968.5 kB Used in GitHub's Storage 
  > 
-> 🏆 1,563 Contributions in the Year 2026
+> 🏆 1,576 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 74 Public Repositories 
  > 
-> 🔑 14 Private Repositories 
+> 🔑 15 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                6519 commits        █████░░░░░░░░░░░░░░░░░░░░   20.81 % 
-🌆 Daytime                11839 commits       █████████░░░░░░░░░░░░░░░░   37.78 % 
-🌃 Evening                9236 commits        ███████░░░░░░░░░░░░░░░░░░   29.48 % 
-🌙 Night                  3739 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+🌞 Morning                6534 commits        █████░░░░░░░░░░░░░░░░░░░░   20.71 % 
+🌆 Daytime                11900 commits       █████████░░░░░░░░░░░░░░░░   37.72 % 
+🌃 Evening                9309 commits        ███████░░░░░░░░░░░░░░░░░░   29.50 % 
+🌙 Night                  3808 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.07 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   4938 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.76 % 
-Tuesday                  7201 commits        ██████░░░░░░░░░░░░░░░░░░░   22.98 % 
-Wednesday                4277 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.65 % 
-Thursday                 3292 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
-Friday                   5778 commits        █████░░░░░░░░░░░░░░░░░░░░   18.44 % 
-Saturday                 2452 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.83 % 
-Sunday                   3395 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Monday                   4964 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
+Tuesday                  7245 commits        ██████░░░░░░░░░░░░░░░░░░░   22.96 % 
+Wednesday                4303 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.64 % 
+Thursday                 3316 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
+Friday                   5802 commits        █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
+Saturday                 2492 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.90 % 
+Sunday                   3429 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.87 % 
 ```
 
 
@@ -115,67 +115,44 @@ Sunday                   3395 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    27 hrs 34 mins      ███████████████████░░░░░░   77.70 % 
-Markdown                 7 hrs 26 mins       █████░░░░░░░░░░░░░░░░░░░░   20.99 % 
-Python                   23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
-YAML                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Other                    27 hrs 29 mins      ███████████████████░░░░░░   75.11 % 
+Markdown                 9 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   24.89 % 
 
 🔥 Editors: 
-Edge                     34 hrs 13 mins      ████████████████████████░   96.48 % 
-Opencode Cli             1 hr 8 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.23 % 
-Codebuddy Code           5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
-OpenCode                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Edge                     36 hrs 35 mins      █████████████████████████   99.95 % 
+Opencode Cli             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-noutious                 8 hrs 40 mins       ██████░░░░░░░░░░░░░░░░░░░   24.44 % 
-eidolon                  4 hrs 38 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.06 % 
-sculta                   2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
-gpui-mobile              2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.45 % 
-shellberth               2 hrs 14 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.33 % 
+noutious                 9 hrs 5 mins        ██████░░░░░░░░░░░░░░░░░░░   24.84 % 
+eidolon                  6 hrs 45 mins       █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
+shellberth               4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.60 % 
+sculta                   2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+gpui-mobile              2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.22 % 
 
 💻 Operating System: 
-Mac                      34 hrs 13 mins      ████████████████████████░   96.48 % 
-Linux                    1 hr 14 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+Mac                      36 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 14 mins (3.52%)
-
-✍️ 352 lines written by AI, 0 lines written by hand (100.0% AI-written)
-
-🔤 1,121,255 Input Tokens, 85,818 Output Tokens
-
-💵 $12.93 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 3 AI Prompts
-
-DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-
-🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 655 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in TypeScript** 
 
 ```text
-TypeScript               29 repos            ████████░░░░░░░░░░░░░░░░░   32.95 % 
-Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
-Rust                     4 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   04.55 % 
-Java                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.41 % 
-Lua                      1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.14 % 
+TypeScript               29 repos            ████████░░░░░░░░░░░░░░░░░   32.22 % 
+Python                   6 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.67 % 
+Java                     3 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   03.33 % 
+Lua                      2 repos             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+Makefile                 1 repo              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
 ```
 
 
 
 
- Last Updated on 17/12/2026 03:52:29 UTC
+ Last Updated on 18/12/2026 03:06:37 UTC
 <!--END_SECTION:waka-->
 
 </details>
