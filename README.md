@@ -68,7 +68,7 @@
 </summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-941%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-941%20hrs%2031%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-398%20hrs%2055%20mins-blue?style=flat)
 
@@ -115,22 +115,22 @@ Sunday                   3463 commits        ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-Other                    23 hrs 26 mins      █████████████████░░░░░░░░   69.24 % 
-Markdown                 10 hrs 24 mins      ████████░░░░░░░░░░░░░░░░░   30.76 % 
+Other                    25 hrs 4 mins       ██████████████████░░░░░░░   70.47 % 
+Markdown                 10 hrs 30 mins      ███████░░░░░░░░░░░░░░░░░░   29.53 % 
 
 🔥 Editors: 
-Edge                     33 hrs 51 mins      █████████████████████████   99.95 % 
+Edge                     35 hrs 35 mins      █████████████████████████   99.95 % 
 Opencode Cli             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🐱‍💻 Projects: 
-eidolon                  8 hrs 33 mins       ██████░░░░░░░░░░░░░░░░░░░   25.26 % 
-noutious                 7 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.10 % 
-shellberth               4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.63 % 
-sculta                   2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.81 % 
-git-filter-repo          2 hrs 7 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.29 % 
+noutious                 7 hrs 29 mins       █████░░░░░░░░░░░░░░░░░░░░   21.03 % 
+eidolon                  6 hrs 51 mins       █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
+shellberth               4 hrs 36 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.96 % 
+MAgent-web               3 hrs 9 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
+sculta                   2 hrs 58 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
 
 💻 Operating System: 
-Mac                      33 hrs 51 mins      █████████████████████████   100.00 % 
+Mac                      35 hrs 35 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -152,7 +152,7 @@ Makefile                 1 repo              ░░░░░░░░░░░�
 
 
 
- Last Updated on 20/12/2026 02:45:35 UTC
+ Last Updated on 21/12/2026 03:05:08 UTC
 <!--END_SECTION:waka-->
 
 </details>
